@@ -1,0 +1,31 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathname.toLowerCase() !== '/index';
+---
+
+{standalone ? (
+	<Layout>
+		<section class="projects section" id="projects">
+			<div class="site-container">
+				<div class="section-heading"><div><p class="eyebrow">Work in the shop</p><h2>Built for Real-World Driving</h2></div></div>
+				<div class="project-grid">
+					<article><span>01</span><h3>Daily Drivers</h3><p>Maintenance and repairs that keep commutes reliable.</p></article>
+					<article><span>02</span><h3>Work Vehicles</h3><p>Practical service to reduce downtime and protect productivity.</p></article>
+					<article><span>03</span><h3>Performance Checks</h3><p>Thorough inspections for handling, braking, and engine performance.</p></article>
+				</div>
+			</div>
+		</section>
+	</Layout>
+) : (
+	<section class="projects section" id="projects">
+		<div class="site-container">
+			<div class="section-heading"><div><p class="eyebrow">Work in the shop</p><h2>Built for Real-World Driving</h2></div></div>
+			<div class="project-grid">
+				<article><span>01</span><h3>Daily Drivers</h3><p>Maintenance and repairs that keep commutes reliable.</p></article>
+				<article><span>02</span><h3>Work Vehicles</h3><p>Practical service to reduce downtime and protect productivity.</p></article>
+				<article><span>03</span><h3>Performance Checks</h3><p>Thorough inspections for handling, braking, and engine performance.</p></article>
+			</div>
+		</div>
+	</section>
+)}

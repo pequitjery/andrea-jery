@@ -1,0 +1,65 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathname.toLowerCase() !== '/index';
+---
+
+{standalone ? (
+	<Layout>
+		<section class="contact section" id="contact">
+			<div class="site-container contact-grid">
+				<div class="contact-copy">
+					<p class="eyebrow">Get in Touch</p>
+					<h2>Let’s Get You Back on the Road.</h2>
+					<p class="contact-description">For service appointments, repair estimates, or questions about your vehicle, contact our team. We look forward to helping you and keeping your vehicle reliable.</p>
+					<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">📍</div><div><strong>Shop Address</strong><span>123 Workshop Street<br />Your City, State 12345</span></div></div>
+					<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">✉</div><div><strong>Direct Inquiries</strong><a href="mailto:service@straightlineautocare.com">service@straightlineautocare.com</a></div></div>
+					<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">☎</div><div><strong>Call the Shop</strong><a href="tel:+15551234567">(555) 123-4567</a></div></div>
+				</div>
+				<div class="contact-form">
+					<h3>Send an Inquiry</h3>
+					<form id="inquiryForm">
+						<div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" required placeholder="e.g. Alex Smith" /></div>
+						<div class="form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" required placeholder="alex@example.com" /></div>
+						<div class="form-group"><label for="vehicle">Vehicle</label><input type="text" id="vehicle" name="vehicle" placeholder="Year, make, and model" /></div>
+						<div class="form-group"><label for="message">Message / Request</label><textarea id="message" name="message" required placeholder="Tell us about the issue or service needed..."></textarea></div>
+						<button type="submit" class="button">Submit Inquiry</button>
+					</form>
+				</div>
+			</div>
+		</section>
+	</Layout>
+) : (
+	<section class="contact section" id="contact">
+		<div class="site-container contact-grid">
+			<div class="contact-copy">
+				<p class="eyebrow">Get in Touch</p>
+				<h2>Let’s Get You Back on the Road.</h2>
+				<p class="contact-description">For service appointments, repair estimates, or questions about your vehicle, contact our team. We look forward to helping you and keeping your vehicle reliable.</p>
+				<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">📍</div><div><strong>Shop Address</strong><span>123 Workshop Street<br />Your City, State 12345</span></div></div>
+				<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">✉</div><div><strong>Direct Inquiries</strong><a href="mailto:service@straightlineautocare.com">service@straightlineautocare.com</a></div></div>
+				<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">☎</div><div><strong>Call the Shop</strong><a href="tel:+15551234567">(555) 123-4567</a></div></div>
+			</div>
+			<div class="contact-form">
+				<h3>Send an Inquiry</h3>
+				<form id="inquiryForm">
+					<div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" required placeholder="e.g. Alex Smith" /></div>
+					<div class="form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" required placeholder="alex@example.com" /></div>
+					<div class="form-group"><label for="vehicle">Vehicle</label><input type="text" id="vehicle" name="vehicle" placeholder="Year, make, and model" /></div>
+					<div class="form-group"><label for="message">Message / Request</label><textarea id="message" name="message" required placeholder="Tell us about the issue or service needed..."></textarea></div>
+					<button type="submit" class="button">Submit Inquiry</button>
+				</form>
+			</div>
+		</div>
+	</section>
+)}
+
+<script>
+	const inquiryForm = document.querySelector<HTMLFormElement>('#inquiryForm');
+
+	inquiryForm?.addEventListener('submit', (event) => {
+		event.preventDefault();
+		window.alert('Thank you for contacting StraightLine Auto Care. Our team will respond shortly.');
+		inquiryForm.reset();
+	});
+</script>

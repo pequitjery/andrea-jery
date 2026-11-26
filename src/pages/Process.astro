@@ -1,0 +1,37 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathname.toLowerCase() !== '/index';
+const steps = [
+	['01', 'Tell Us What You Notice', 'Share the sounds, smells, or warning lights, and when they happen.'],
+	['02', 'Inspect & Diagnose', 'We inspect the vehicle and explain exactly what needs attention.'],
+	['03', 'Approve the Work', 'You receive clear recommendations and a firm estimate before repairs begin.'],
+	['04', 'Get Back on the Road', 'We complete the repair, test the vehicle, and review the work with you.'],
+];
+---
+
+{standalone ? (
+	<Layout>
+		<section class="process section" id="process">
+			<div class="site-container">
+				<div class="section-heading"><div><p class="eyebrow">The StraightLine process</p><h2>No Guesswork. No Surprises.</h2></div></div>
+				<div class="process-grid">
+					{steps.map(([number, title, description]) => (
+						<article class="process-step"><span>{number}</span><h3>{title}</h3><p>{description}</p></article>
+					))}
+				</div>
+			</div>
+		</section>
+	</Layout>
+) : (
+	<section class="process section" id="process">
+		<div class="site-container">
+			<div class="section-heading"><div><p class="eyebrow">The StraightLine process</p><h2>No Guesswork. No Surprises.</h2></div></div>
+			<div class="process-grid">
+				{steps.map(([number, title, description]) => (
+					<article class="process-step"><span>{number}</span><h3>{title}</h3><p>{description}</p></article>
+				))}
+			</div>
+		</div>
+	</section>
+)}

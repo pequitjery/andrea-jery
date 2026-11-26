@@ -1,0 +1,33 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathname.toLowerCase() !== '/index';
+---
+
+{standalone ? (
+	<Layout>
+		<section class="about section" id="about">
+			<div class="site-container about-grid">
+				<div class="about-mark"><img src="/straightline-logo.png" alt="" /></div>
+				<div class="about-copy">
+					<p class="eyebrow">About StraightLine Auto Care</p>
+					<h2>Reliable Automotive Care, Done the Right Way.</h2>
+					<p>StraightLine Auto Care is a local mechanical shop focused on dependable repairs, honest guidance, and practical solutions for everyday drivers. This website makes it easy to explore our services, understand our repair process, and find the right way to contact the shop.</p>
+					<ul><li>Maintenance and repairs for everyday vehicles</li><li>Clear recommendations and straightforward communication</li><li>Careful service focused on safety and reliability</li></ul>
+				</div>
+			</div>
+		</section>
+	</Layout>
+) : (
+	<section class="about section" id="about">
+		<div class="site-container about-grid">
+			<div class="about-mark"><img src="/straightline-logo.png" alt="" /></div>
+			<div class="about-copy">
+				<p class="eyebrow">About StraightLine Auto Care</p>
+				<h2>Reliable Automotive Care, Done the Right Way.</h2>
+				<p>StraightLine Auto Care is a local mechanical shop focused on dependable repairs, honest guidance, and practical solutions for everyday drivers. This website makes it easy to explore our services, understand our repair process, and find the right way to contact the shop.</p>
+				<ul><li>Maintenance and repairs for everyday vehicles</li><li>Clear recommendations and straightforward communication</li><li>Careful service focused on safety and reliability</li></ul>
+			</div>
+		</div>
+	</section>
+)}

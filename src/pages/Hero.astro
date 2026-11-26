@@ -1,0 +1,33 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathname.toLowerCase() !== '/index';
+---
+
+{standalone ? (
+	<Layout>
+		<section class="hero" id="hero">
+			<div class="hero-grid site-container">
+				<div class="hero-copy">
+					<p class="eyebrow">Independent automotive service</p>
+					<h1>HONEST REPAIR.<br /><span>READY ROAD.</span></h1>
+					<p class="hero-lede">StraightLine Auto Care provides dependable diagnostics and repairs for everyday drivers, work vehicles, and the cars you care about.</p>
+					<div class="hero-actions"><a class="button button-secondary" href="#services">View Services</a></div>
+				</div>
+				<div class="hero-panel" aria-label="Shop highlights"><div class="hero-logo-wrap"><img src="/straightline-logo.png" alt="StraightLine Auto Care" /></div></div>
+			</div>
+		</section>
+	</Layout>
+) : (
+	<section class="hero" id="hero">
+		<div class="hero-grid site-container">
+			<div class="hero-copy">
+				<p class="eyebrow">Independent automotive service</p>
+				<h1>HONEST REPAIR.<br /><span>READY ROAD.</span></h1>
+				<p class="hero-lede">StraightLine Auto Care provides dependable diagnostics and repairs for everyday drivers, work vehicles, and the cars you care about.</p>
+				<div class="hero-actions"><a class="button button-secondary" href="#services">View Services</a></div>
+			</div>
+			<div class="hero-panel" aria-label="Shop highlights"><div class="hero-logo-wrap"><img src="/straightline-logo.png" alt="StraightLine Auto Care" /></div></div>
+		</div>
+	</section>
+)}
