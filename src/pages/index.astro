@@ -1,5 +1,5 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from './Hero.astro';
 import Services from './Services.astro';
 import Process from './Process.astro';
@@ -8,16 +8,16 @@ import Projects from './Projects.astro';
 import Contact from './Contact.astro';
 ---
 
-<Layout>
+<BaseLayout>
 	<Hero />
 	<Services />
 	<Process />
 	<About />
 	<Projects />
 	<Contact />
-</Layout>
+</BaseLayout>
 
-<style>
+<style is:global>
 	.hero {
 		min-height: 620px;
 		display: flex;

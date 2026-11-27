@@ -1,5 +1,5 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
 
 const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathname.toLowerCase() !== '/index';
 const services = [
@@ -11,7 +11,7 @@ const services = [
 ---
 
 {standalone ? (
-	<Layout>
+	<BaseLayout>
 		<section class="services section" id="services">
 			<div class="site-container">
 				<div class="section-heading">
@@ -29,7 +29,7 @@ const services = [
 				</div>
 			</div>
 		</section>
-	</Layout>
+	</BaseLayout>
 ) : (
 	<section class="services section" id="services">
 		<div class="site-container">

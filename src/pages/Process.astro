@@ -1,5 +1,5 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
 
 const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathname.toLowerCase() !== '/index';
 const steps = [
@@ -11,7 +11,7 @@ const steps = [
 ---
 
 {standalone ? (
-	<Layout>
+	<BaseLayout>
 		<section class="process section" id="process">
 			<div class="site-container">
 				<div class="section-heading"><div><p class="eyebrow">The StraightLine process</p><h2>No Guesswork. No Surprises.</h2></div></div>
@@ -22,7 +22,7 @@ const steps = [
 				</div>
 			</div>
 		</section>
-	</Layout>
+	</BaseLayout>
 ) : (
 	<section class="process section" id="process">
 		<div class="site-container">

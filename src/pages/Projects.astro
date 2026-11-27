@@ -1,11 +1,11 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
 
 const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathname.toLowerCase() !== '/index';
 ---
 
 {standalone ? (
-	<Layout>
+	<BaseLayout>
 		<section class="projects section" id="projects">
 			<div class="site-container">
 				<div class="section-heading"><div><p class="eyebrow">Work in the shop</p><h2>Built for Real-World Driving</h2></div></div>
@@ -16,7 +16,7 @@ const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathnam
 				</div>
 			</div>
 		</section>
-	</Layout>
+	</BaseLayout>
 ) : (
 	<section class="projects section" id="projects">
 		<div class="site-container">
