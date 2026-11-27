@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start Astro development server",
+			"type": "shell",
+			"command": "npx astro dev --background",
+			"isBackground": true
+		}
+	]
+}
