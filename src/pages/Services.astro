@@ -3,10 +3,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathname.toLowerCase() !== '/index';
 const services = [
-	{ number: '01', title: 'Preventive Maintenance', description: 'Keep your vehicle dependable with oil changes, fluid services, filters, belts, and scheduled maintenance.' },
-	{ number: '02', title: 'Vehicle Diagnostics', description: 'We trace warning lights, unusual noises, and performance issues to find the real problem before repairs begin.' },
-	{ number: '03', title: 'Brake Service', description: 'Protect your stopping power with brake inspections, pad and rotor replacement, fluid service, and repairs.' },
-	{ number: '04', title: 'Tires & Steering', description: 'Improve ride comfort and control with tire service, rotations, wheel alignment checks, and steering repairs.' },
+	{ number: '01', title: 'Phone & Tablet Repairs', description: 'Screen, battery, and charging-port repairs for supported phones and tablets.' },
+	{ number: '02', title: 'Computer Hardware', description: 'Diagnose laptop and desktop problems, replace supported components, and help with upgrades.' },
+	{ number: '03', title: 'Software Troubleshooting', description: 'Get help with setup, operating-system issues, connectivity, and slow performance.' },
+	{ number: '04', title: 'Device Setup & Data Transfer', description: 'Set up a new device and move files from your old one, with clear guidance at every step.' },
 ];
 ---
 
@@ -15,8 +15,8 @@ const services = [
 		<section class="services section" id="services">
 			<div class="site-container">
 				<div class="section-heading">
-					<div><p class="eyebrow">What we do</p><h2>Complete Auto Care</h2></div>
-					<p>Professional maintenance and repair from a team that takes pride in doing the job right.</p>
+					<div><p class="eyebrow">Services & skills</p><h2>How We Can Help</h2></div>
+					<p>Explore the repairs and technical support we offer for everyday devices.</p>
 				</div>
 				<div class="service-grid">
 					{services.map((service) => (
@@ -34,8 +34,8 @@ const services = [
 	<section class="services section" id="services">
 		<div class="site-container">
 			<div class="section-heading">
-				<div><p class="eyebrow">What we do</p><h2>Complete Auto Care</h2></div>
-				<p>Professional maintenance and repair from a team that takes pride in doing the job right.</p>
+				<div><p class="eyebrow">Services & skills</p><h2>How We Can Help</h2></div>
+				<p>Explore the repairs and technical support we offer for everyday devices.</p>
 			</div>
 			<div class="service-grid">
 				{services.map((service) => (

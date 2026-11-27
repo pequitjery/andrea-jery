@@ -10,9 +10,9 @@ const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathnam
 			<div class="site-container contact-grid">
 				<div class="contact-copy">
 					<p class="eyebrow">Get in Touch</p>
-					<h2>Let’s Get You Back on the Road.</h2>
-					<p class="contact-description">For service appointments, repair estimates, or questions about your vehicle, contact our team. We look forward to helping you and keeping your vehicle reliable.</p>
-					<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">📍</div><div><strong>Shop Address</strong><span>123 Workshop Street<br />Your City, State 12345</span></div></div>
+					<h2>Let’s Get Your Device Working Again.</h2>
+					<p class="contact-description">Need a repair or have a question about your device? Tell us what’s going on and our team will help you explore the next steps.</p>
+					<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">📍</div><div><strong>Visit Our Shop</strong><span>123 Workshop Street<br />Your City, State 12345</span></div></div>
 					<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">✉</div><div><strong>Direct Inquiries</strong><a href="mailto:service@straightlineautocare.com">service@straightlineautocare.com</a></div></div>
 					<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">☎</div><div><strong>Call the Shop</strong><a href="tel:+15551234567">(555) 123-4567</a></div></div>
 				</div>
@@ -21,8 +21,8 @@ const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathnam
 					<form id="inquiryForm">
 						<div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" required placeholder="e.g. Alex Smith" /></div>
 						<div class="form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" required placeholder="alex@example.com" /></div>
-						<div class="form-group"><label for="vehicle">Vehicle</label><input type="text" id="vehicle" name="vehicle" placeholder="Year, make, and model" /></div>
-						<div class="form-group"><label for="message">Message / Request</label><textarea id="message" name="message" required placeholder="Tell us about the issue or service needed..."></textarea></div>
+						<div class="form-group"><label for="device">Device</label><input type="text" id="device" name="device" placeholder="Device type, make, and model" /></div>
+						<div class="form-group"><label for="message">Message / Request</label><textarea id="message" name="message" required placeholder="Describe the issue you’re experiencing..."></textarea></div>
 						<button type="submit" class="button">Submit Inquiry</button>
 					</form>
 				</div>
@@ -34,9 +34,9 @@ const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathnam
 		<div class="site-container contact-grid">
 			<div class="contact-copy">
 				<p class="eyebrow">Get in Touch</p>
-				<h2>Let’s Get You Back on the Road.</h2>
-				<p class="contact-description">For service appointments, repair estimates, or questions about your vehicle, contact our team. We look forward to helping you and keeping your vehicle reliable.</p>
-				<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">📍</div><div><strong>Shop Address</strong><span>123 Workshop Street<br />Your City, State 12345</span></div></div>
+				<h2>Let’s Get Your Device Working Again.</h2>
+				<p class="contact-description">Need a repair or have a question about your device? Tell us what’s going on and our team will help you explore the next steps.</p>
+				<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">📍</div><div><strong>Visit Our Shop</strong><span>123 Workshop Street<br />Your City, State 12345</span></div></div>
 				<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">✉</div><div><strong>Direct Inquiries</strong><a href="mailto:service@straightlineautocare.com">service@straightlineautocare.com</a></div></div>
 				<div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true">☎</div><div><strong>Call the Shop</strong><a href="tel:+15551234567">(555) 123-4567</a></div></div>
 			</div>
@@ -45,8 +45,8 @@ const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathnam
 				<form id="inquiryForm">
 					<div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" required placeholder="e.g. Alex Smith" /></div>
 					<div class="form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" required placeholder="alex@example.com" /></div>
-					<div class="form-group"><label for="vehicle">Vehicle</label><input type="text" id="vehicle" name="vehicle" placeholder="Year, make, and model" /></div>
-					<div class="form-group"><label for="message">Message / Request</label><textarea id="message" name="message" required placeholder="Tell us about the issue or service needed..."></textarea></div>
+					<div class="form-group"><label for="device">Device</label><input type="text" id="device" name="device" placeholder="Device type, make, and model" /></div>
+					<div class="form-group"><label for="message">Message / Request</label><textarea id="message" name="message" required placeholder="Describe the issue you’re experiencing..."></textarea></div>
 					<button type="submit" class="button">Submit Inquiry</button>
 				</form>
 			</div>
@@ -59,7 +59,7 @@ const standalone = Astro.url.pathname.toLowerCase() !== '/' && Astro.url.pathnam
 
 	inquiryForm?.addEventListener('submit', (event) => {
 		event.preventDefault();
-		window.alert('Thank you for contacting StraightLine Auto Care. Our team will respond shortly.');
+		window.alert('Thank you for contacting StraightLine Device Repair. Our team will respond shortly.');
 		inquiryForm.reset();
 	});
 </script>
